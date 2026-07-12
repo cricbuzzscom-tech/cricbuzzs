@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cricbuzzs – Cricket Updates & Schedule</title>
+
+<meta
+  name="description"
+  content="Daily cricket schedules, match updates and sports information."
+>
+
+<!-- ============================= -->
+<!-- META PIXEL BASE CODE START -->
+<!-- Pixel ID: 2943591162645386 -->
+<!-- ============================= -->
+
+<script>
+!function(f,b,e,v,n,t,s){
+  if(f.fbq)return;
+
+  n=f.fbq=function(){
+    n.callMethod
+      ? n.callMethod.apply(n,arguments)
+      : n.queue.push(arguments);
+  };
+
+  if(!f._fbq)f._fbq=n;
+
+  n.push=n;
+  n.loaded=true;
+  n.version='2.0';
+  n.queue=[];
+
+  t=b.createElement(e);
+  t.async=true;
+  t.src=v;
+
+  s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s);
+
+}(window, document, 'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '2943591162645386');
+
+/* Har page load par chalega */
+fbq('track', 'PageView');
+
+/* Landing page content dekha */
+fbq('track', 'ViewContent', {
+  content_name: 'Cricbuzzs Landing Page',
+  content_category: 'Cricket Information',
+  content_type: 'website'
+});
+</script>
+
+<!-- META PIXEL BASE CODE END -->
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#080808;
+  color:#fff;
+  text-align:center;
+}
+
+.hero{
+  min-height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.75),rgba(90,0,0,.85)),
+    url('https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1400&q=80');
+
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:25px;
+}
+
+.card{
+  max-width:430px;
+  width:100%;
+  background:rgba(0,0,0,.72);
+  border:2px solid #b40018;
+  border-radius:22px;
+  padding:30px 22px;
+  box-shadow:0 0 30px #b40018;
+}
+
+.logo{
+  font-size:42px;
+  font-weight:900;
+}
+
+.logo span{
+  color:#12d6c9;
+}
+
+h1{
+  margin:18px 0 8px;
+  font-size:30px;
+  color:#fff;
+}
+
+p{
+  color:#ddd;
+  font-size:16px;
+  line-height:1.5;
+}
+
+.btn{
+  display:block;
+  margin:18px auto;
+  padding:16px;
+  border-radius:14px;
+  text-decoration:none;
+  font-size:20px;
+  font-weight:800;
+  color:#fff;
+  transition:transform .2s, opacity .2s;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  opacity:.92;
+}
+
+.btn:active{
+  transform:scale(.98);
+}
+
+.web{
+  background:#b40018;
+}
+
+.wa{
+  background:#12a855;
+}
+
+.footer{
+  font-size:13px;
+  color:#aaa;
+  margin-top:18px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Pixel fallback for users with JavaScript disabled -->
+<noscript>
+  <img
+    height="1"
+    width="1"
+    style="display:none"
+    alt=""
+    src="https://www.facebook.com/tr?id=2943591162645386&ev=PageView&noscript=1"
+  >
+</noscript>
+
+<div class="hero">
+  <div class="card">
+
+    <div class="logo">
+      cricbuzz<span>s</span>
+    </div>
+
+    <h1>Cricket Updates & Schedule</h1>
+
+    <p>
+      Daily cricket schedule, match updates and sports
+      information in one place.
+    </p>
+
+    <!-- OPEN WEBSITE BUTTON -->
+    <a
+      class="btn web"
+      id="openWebsiteBtn"
+      href="https://cricbuzzs.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      🌐 Open Website
+    </a>
+
+    <!-- WHATSAPP BUTTON -->
+    <a
+      class="btn wa"
+      id="whatsappBtn"
+      href="https://wa.me/6285654200622"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      💬 Chat on WhatsApp
+    </a>
+
+    <div class="footer">
+      © 2026 Cricbuzzs • 18+ Responsible Use
+    </div>
+
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const openWebsiteBtn = document.getElementById('openWebsiteBtn');
+  const whatsappBtn = document.getElementById('whatsappBtn');
+
+  /*
+   * Open Website button tracking
+   * Ye actual registration nahi hai.
+   * Sirf outbound website button click track karta hai.
+   */
+  openWebsiteBtn.addEventListener('click', function (event) {
+    event.preventDefault();
+
+    const destinationUrl = this.href;
+
+    fbq('trackCustom', 'OpenWebsiteClick', {
+      button_name: 'Open Website',
+      destination: 'cricbuzzs.com',
+      page_name: 'Cricbuzzs Landing Page'
+    });
+
+    /*
+     * Browser ko event bhejne ke liye
+     * 350 milliseconds ka samay diya gaya hai.
+     */
+    setTimeout(function () {
+      window.open(destinationUrl, '_blank', 'noopener,noreferrer');
+    }, 350);
+  });
+
+  /*
+   * WhatsApp button tracking
+   */
+  whatsappBtn.addEventListener('click', function (event) {
+    event.preventDefault();
+
+    const whatsappUrl = this.href;
+
+    /*
+     * Standard Meta event
+     */
+    fbq('track', 'Contact', {
+      contact_method: 'WhatsApp',
+      page_name: 'Cricbuzzs Landing Page'
+    });
+
+    /*
+     * Custom detailed event
+     */
+    fbq('trackCustom', 'WhatsAppClick', {
+      button_name: 'Chat on WhatsApp',
+      contact_method: 'WhatsApp',
+      page_name: 'Cricbuzzs Landing Page'
+    });
+
+    setTimeout(function () {
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    }, 350);
+  });
+
+});
+</script>
+
+</body>
+</html>
